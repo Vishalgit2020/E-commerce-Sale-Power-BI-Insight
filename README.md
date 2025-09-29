@@ -11,4 +11,6 @@ The Power BI dashboard includes the following key features:
 - **Average Metrics** – Average profit, quantity, and sales per category or time period    
 - **Category & Subcategory Analysis** – Performance across different product lines   
 - **Customer Segmentation** – Analyze purchasing behavior by customer type  
-
+- **Profit/Loss by Month** – Clear breakdown of profitable and loss-making months
+- **Payment Mode Analysis** – Insights into preferred payment methods used by customers.
+  
